@@ -1,0 +1,11 @@
+{
+  "name": "preko-plota",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Preko plota (Over the Fence): a 3D neighbourhood kids' baseball game for the browser",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node tests/simulate.js",
+    "start": "npm run build && npx --yes http-server -p 8080 -c-1 ."
+  }
+}
